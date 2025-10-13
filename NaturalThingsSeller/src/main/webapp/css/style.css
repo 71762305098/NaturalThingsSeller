@@ -1,0 +1,147 @@
+/* General Reset and Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #388e3c !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #fff !important;
+}
+
+.navbar a {
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #c8e6c9 !important;
+}
+
+/* Hero Section */
+.hero {
+    background: url('../images/nature-bg.jpg') no-repeat center center;
+    background-size: cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Info Section */
+.info-section {
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.info-section h3 {
+    font-weight: 600;
+    color: #2e7d32;
+}
+
+.info-section p {
+    color: #555;
+}
+
+/* Product Cards */
+.product-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.btn-success, .btn-outline-success {
+    border-radius: 30px;
+    padding: 8px 20px;
+}
+
+.btn-light:hover {
+    background-color: #e8f5e9;
+}
+
+/* Footer */
+.footer {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+/* Forms */
+form {
+    max-width: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    margin-top: 50px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input[type="submit"],
+button {
+    background-color: #388e3c;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #2e7d32;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+    .hero p {
+        font-size: 16px;
+    }
+}

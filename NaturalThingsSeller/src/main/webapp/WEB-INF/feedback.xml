@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feedbacks>
+    <feedback>
+        <name>Manikandan G</name>
+        <email>manikandan@example.com</email>
+        <product>Notebook</product>
+        <rating>5</rating>
+        <comments>Excellent quality and fast delivery!</comments>
+    </feedback>
+    <feedback>
+        <name>Priya R</name>
+        <email>priya@example.com</email>
+        <product>Pen Set</product>
+        <rating>4</rating>
+        <comments>Good pen set, but packaging could be better.</comments>
+    </feedback>
+</feedbacks>
